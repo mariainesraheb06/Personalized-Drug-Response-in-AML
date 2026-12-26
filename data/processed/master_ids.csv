@@ -1,0 +1,943 @@
+dbgap_subject_id,dbgap_dnaseq_sample,dbgap_rnaseq_sample,specimen_id,cohort,specimenType,isRelapse,rnaSeq,exomeSeq,totalDrug,has_drug,has_rnaseq,has_dnaseq
+2476,BA2102D,,BA2102D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2476,BA2005D,,BA2005D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2476,BA3074D,,BA3074D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2476,BA2555D,,BA2555D,Waves1+2,Peripheral Blood,TRUE,n,y,n,False,False,True
+2476,,BA3073R,BA3073R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2157,BA2452D,BA2452R,BA2452R,Both,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2053,BA2673D,,BA2673D,Waves1+2,Leukapheresis,FALSE,n,y,n,False,False,True
+2053,BA2803D,,BA2803D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2269,,BA2922R,BA2922R,Waves1+2,Bone Marrow Aspirate,TRUE,y,n,y,True,True,False
+2295,BA2216D,,BA2216D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2295,BA2859D,,BA2859D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2030,BA2336D,,BA2336D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2030,BA2708D,,BA2708D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2551,BA2643D,,BA2643D,Waves1+2,Leukapheresis,FALSE,n,y,n,False,False,True
+2551,BA2265D,,BA2265D,Waves1+2,Peripheral Blood,TRUE,n,y,n,False,False,True
+2551,BA2460D,,BA2460D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2401,BA2067D,,BA2067D,Waves1+2,Leukapheresis,FALSE,n,y,n,False,False,True
+2302,BA2881D,,BA2881D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2479,BA2012D,,BA2012D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2479,BA2352D,,BA2352D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2479,BA2630D,,BA2630D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2451,BA2335D,,BA2335D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2313,BA2707D,BA2707R,BA2707R,Both,Peripheral Blood,TRUE,y,y,y,True,True,True
+2380,BA2825D,,BA2825D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2380,BA2435D,,BA2435D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2164,BA2916D,,BA2916D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2164,BA3035D,,BA3035D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2207,BA3039D,,BA3039D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2751,BA3172D,,BA3172D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2418,,BA2409R,BA2409R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2374,BA3021D,,BA3021D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,y,True,False,True
+2374,,BA2480R,BA2480R,Waves1+2,Peripheral Blood,TRUE,y,n,y,True,True,False
+2099,,BA2496R,BA2496R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2503,BA2136D,,BA2136D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2391,,BA3037R,BA3037R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2059,BA2831D,,BA2831D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2059,BA2847D,,BA2847D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2059,BA2045D,,BA2045D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2446,BA2236D,BA2236R,BA2236R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2799,BA3439D,,BA3439D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2007,BA2918D,,BA2918D,Waves1+2,Leukapheresis,FALSE,n,y,y,True,False,True
+2398,,BA2172R,BA2172R,Waves1+2,Peripheral Blood,unknown,y,n,y,True,True,False
+2580,BA3042D,BA3042R,BA3042R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2271,,BA2865R,BA2865R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2545,,BA2923R,BA2923R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2491,BA2003D,BA2003R,BA2003R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2518,,BA2751R,BA2751R,Waves1+2,Leukapheresis,FALSE,y,n,y,True,True,False
+2193,,BA2055R,BA2055R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2771,,BA3395R,BA3395R,Waves3+4,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2340,,BA2286R,BA2286R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2384,BA2763D,,BA2763D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2489,BA2488D,BA2488R,BA2488R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2606,BA3379D,BA3379R,BA3379R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2038,,BA2887R,BA2887R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2034,BA2712D,BA2712R,BA2712R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2087,BA2858D,BA2858R,BA2858R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2787,BA3354D,,BA3354D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2762,BA3409D,,BA3409D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2642,BA3097D,,BA3097D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2710,BA3288D,,BA3288D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2635,BA3387D,,BA3387D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2821,BA3159D,,BA3159D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2469,BA2068D,BA2068R,BA2068R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2378,BA2104D,BA2104R,BA2104R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2832,BA3124D,BA3124R,BA3124R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2828,BA3106D,,BA3106D,Waves3+4,Bone Marrow Aspirate,unknown,n,y,n,False,False,True
+2745,BA3259D,,BA3259D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2466,BA2921D,BA2921R,BA2921R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2081,,BA2449R,BA2449R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2298,BA2360D,BA2360R,BA2360R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2005,BA2802D,BA2802R,BA2802R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2407,BA2235D,BA2235R,BA2235R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2278,BA3038D,BA3038R,BA3038R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2239,BA3006D,BA3006R,BA3006R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2173,BA2245D,BA2245R,BA2245R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2286,BA2667D,BA2667R,BA2667R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2326,BA2239D,BA2239R,BA2239R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2501,BA2359D,,BA2359D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2235,BA2782D,BA2782R,BA2782R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2097,BA2649D,BA2649R,BA2649R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2125,BA2117D,,BA2117D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2249,BA2257D,,BA2257D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2070,BA2258D,,BA2258D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,y,True,False,True
+2070,BA2592D,BA2592R,BA2592R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2015,BA2861D,BA2861R,BA2861R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2091,BA2684D,,BA2684D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2417,BA2598D,,BA2598D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2417,,BA2134R,BA2134R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2312,BA2337D,,BA2337D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2509,BA2909D,BA2909R,BA2909R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2473,BA2429D,BA2429R,BA2429R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2191,BA2653D,BA2653R,BA2653R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2506,,BA2947R,BA2947R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2022,BA2032D,BA2032R,BA2032R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2220,BA2162D,BA2162R,BA2162R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2142,BA2991D,,BA2991D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2339,BA2564D,BA2564R,BA2564R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2578,BA3043D,BA3043R,BA3043R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2290,BA2597D,BA2597R,BA2597R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2396,BA2315D,,BA2315D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2682,BA3262D,,BA3262D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2683,,BA3243R,BA3243R,Waves3+4,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2055,BA2106D,BA2106R,BA2106R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2055,,BA2939R,BA2939R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2559,BA2427D,BA2427R,BA2427R,Waves1+2,Peripheral Blood,TRUE,y,y,n,False,True,True
+2274,BA2841D,BA2841R,BA2841R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,n,False,True,True
+2429,BA2446D,BA2446R,BA2446R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2429,BA2025D,BA2025R,BA2025R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2579,BA3045D,,BA3045D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2230,BA2645D,BA2645R,BA2645R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2543,BA2525D,BA2525R,BA2525R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2198,BA2542D,,BA2542D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2198,BA2876D,BA2876R,BA2876R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2245,BA2357D,BA2357R,BA2357R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2245,BA2640D,,BA2640D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2259,BA2546D,BA2546R,BA2546R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2403,BA2742D,BA2742R,BA2742R,Waves1+2,Leukapheresis,FALSE,y,y,y,True,True,True
+2403,BA2316D,BA2316R,BA2316R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2071,BA2007D,,BA2007D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2195,BA2421D,BA2421R,BA2421R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2188,BA2225D,,BA2225D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2221,BA2087D,BA2087R,BA2087R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2261,BA2910D,BA2910R,BA2910R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2128,BA2148D,BA2148R,BA2148R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2186,BA2329D,BA2329R,BA2329R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2186,BA2677D,BA2677R,BA2677R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2789,,BA3178R,BA3178R,Waves3+4,Peripheral Blood,FALSE,y,n,n,False,True,False
+2789,BA3282D,,BA3282D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2826,BA3093D,,BA3093D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2256,BA2060D,,BA2060D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2115,BA2072D,BA2072R,BA2072R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2079,BA3029D,BA3029R,BA3029R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2079,BA2735D,BA2735R,BA2735R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2408,BA2733D,BA2733R,BA2733R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2408,BA2193D,,BA2193D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2281,BA2995D,BA2995R,BA2995R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2179,BA2069D,BA2069R,BA2069R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2485,BA2100D,BA2100R,BA2100R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2485,BA2953D,BA2953R,BA2953R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2288,BA2681D,BA2681R,BA2681R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2105,BA2248D,BA2248R,BA2248R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2504,BA2191D,,BA2191D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2108,,BA2832R,BA2832R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2248,BA2308D,BA2308R,BA2308R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2248,,BA2413R,BA2413R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2419,BA2701D,BA2701R,BA2701R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2047,BA2634D,BA2634R,BA2634R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2272,BA2996D,,BA2996D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2212,BA2937D,BA2937R,BA2937R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2254,BA2600D,BA2600R,BA2600R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2365,BA2019D,BA2019R,BA2019R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2260,BA2412D,BA2412R,BA2412R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2270,BA2334D,BA2334R,BA2334R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2270,,BA2050R,BA2050R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2109,BA2894D,,BA2894D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2777,BA3230D,BA3230R,BA3230R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2229,BA2779D,,BA2779D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2159,BA2481D,BA2481R,BA2481R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2036,BA2731D,BA2731R,BA2731R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2405,BA2418D,BA2418R,BA2418R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2359,BA2672D,,BA2672D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2499,BA2294D,BA2294R,BA2294R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2012,BA2616D,,BA2616D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2016,BA2816D,BA2816R,BA2816R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2539,BA2255D,,BA2255D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2539,BA2814D,BA2814R,BA2814R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2369,BA2631D,BA2631R,BA2631R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2075,BA2023D,BA2023R,BA2023R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2330,BA2375D,BA2375R,BA2375R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2540,,BA2485R,BA2485R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,n,False,True,False
+2540,BA2254D,,BA2254D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2373,BA2455D,BA2455R,BA2455R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2576,BA2636D,BA2636R,BA2636R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2492,BA2325D,BA2325R,BA2325R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2399,BA2169D,BA2169R,BA2169R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2399,BA2246D,,BA2246D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2017,BA2156D,BA2156R,BA2156R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2567,BA2511D,BA2511R,BA2511R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2297,BA2168D,BA2168R,BA2168R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2023,BA2834D,,BA2834D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2023,,BA2505R,BA2505R,Waves1+2,Peripheral Blood,FALSE,y,n,n,False,True,False
+2413,BA2860D,BA2860R,BA2860R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2273,BA2871D,BA2871R,BA2871R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2458,BA2655D,BA2655R,BA2655R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2045,BA2628D,,BA2628D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2006,BA2665D,,BA2665D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2345,BA2227D,BA2227R,BA2227R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2563,BA2812D,BA2812R,BA2812R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2562,BA2125D,BA2125R,BA2125R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2314,BA2603D,BA2603R,BA2603R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2300,BA2808D,BA2808R,BA2808R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2574,BA2282D,BA2282R,BA2282R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2067,BA2482D,BA2482R,BA2482R,Both,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2227,BA2822D,BA2822R,BA2822R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2581,BA3047D,,BA3047D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,y,True,False,True
+2554,BA2594D,BA2594R,BA2594R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2205,BA2747D,BA2747R,BA2747R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2325,BA2864D,,BA2864D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2231,BA2561D,BA2561R,BA2561R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2231,BA2977D,,BA2977D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2231,,BA2094R,BA2094R,Waves1+2,Peripheral Blood,FALSE,y,n,n,False,True,False
+2331,BA2332D,,BA2332D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2162,BA2567D,BA2567R,BA2567R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2561,BA2906D,BA2906R,BA2906R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2123,BA2956D,BA2956R,BA2956R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2204,BA2963D,,BA2963D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2569,BA2768D,,BA2768D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2029,BA2474D,BA2474R,BA2474R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2029,BA2065D,BA2065R,BA2065R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2241,,BA2737R,BA2737R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2241,,BA2463R,BA2463R,Waves1+2,Peripheral Blood,TRUE,y,n,y,True,True,False
+2512,BA2998D,,BA2998D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2020,BA2006D,BA2006R,BA2006R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2027,BA2936D,,BA2936D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2305,BA2110D,BA2110R,BA2110R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2560,BA2438D,,BA2438D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2459,BA2071D,,BA2071D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2317,BA2199D,,BA2199D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2317,BA2915D,BA2915R,BA2915R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2348,BA2992D,BA2992R,BA2992R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2394,BA2220D,BA2220R,BA2220R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2394,BA2720D,BA2720R,BA2720R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2165,BA2063D,BA2063R,BA2063R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2165,BA3330D,,BA3330D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2243,BA2759D,,BA2759D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2474,BA2982D,,BA2982D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2397,BA2772D,BA2772R,BA2772R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2252,BA2960D,,BA2960D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2130,BA2935D,BA2935R,BA2935R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2447,BA2260D,BA2260R,BA2260R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2447,BA2787D,BA2787R,BA2787R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2042,BA2073D,,BA2073D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2008,BA2676D,BA2676R,BA2676R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2279,BA2948D,BA2948R,BA2948R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2102,BA2498D,,BA2498D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2082,BA2161D,,BA2161D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2684,BA3296D,BA3296R,BA3296R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2134,BA2524D,BA2524R,BA2524R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2448,BA2811D,BA2811R,BA2811R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2176,BA2540D,BA2540R,BA2540R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2423,BA2358D,,BA2358D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2490,BA2928D,BA2928R,BA2928R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2336,BA2302D,BA2302R,BA2302R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2336,BA2343D,,BA2343D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2388,BA2147D,,BA2147D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2166,BA2792D,BA2792R,BA2792R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2160,BA2651D,BA2651R,BA2651R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2148,BA2595D,BA2595R,BA2595R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2184,BA2619D,BA2619R,BA2619R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2457,BA3013D,BA3013R,BA3013R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2457,BA2278D,,BA2278D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2416,BA2356D,,BA2356D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2354,BA2018D,,BA2018D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2354,BA2405D,BA2405R,BA2405R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2376,BA2856D,BA2856R,BA2856R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2352,BA2557D,,BA2557D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2233,BA2781D,,BA2781D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2406,BA2753D,,BA2753D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2113,BA2699D,,BA2699D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2385,BA2377D,BA2377R,BA2377R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2003,BA2499D,BA2499R,BA2499R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2118,BA2059D,,BA2059D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2167,BA2016D,,BA2016D,Waves1+2,Peripheral Blood,TRUE,n,y,y,True,False,True
+2089,BA2330D,,BA2330D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2112,BA2350D,BA2350R,BA2350R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2149,BA3023D,BA3023R,BA3023R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2149,BA2074D,,BA2074D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2054,,BA2095R,BA2095R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2452,BA3026D,,BA3026D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2199,BA2275D,BA2275R,BA2275R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2529,BA2901D,BA2901R,BA2901R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2529,BA2221D,BA2221R,BA2221R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2454,BA2387D,BA2387R,BA2387R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2104,BA2313D,,BA2313D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2104,BA2517D,,BA2517D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2104,BA2657D,BA2657R,BA2657R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2558,BA2962D,BA2962R,BA2962R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2013,BA2195D,BA2195R,BA2195R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2289,BA2688D,BA2688R,BA2688R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2106,BA2420D,BA2420R,BA2420R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2510,BA2727D,BA2727R,BA2727R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2169,BA2756D,BA2756R,BA2756R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2169,BA2086D,,BA2086D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2026,BA2122D,BA2122R,BA2122R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2370,BA2053D,BA2053R,BA2053R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2135,BA2080D,BA2080R,BA2080R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2200,BA2415D,BA2415R,BA2415R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2358,BA2081D,BA2081R,BA2081R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2050,BA2354D,BA2354R,BA2354R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2729,BA3273D,BA3273R,BA3273R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2455,BA2893D,BA2893R,BA2893R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2389,BA2266D,,BA2266D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2267,BA2044D,BA2044R,BA2044R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2335,BA2309D,BA2309R,BA2309R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2480,BA2489D,BA2489R,BA2489R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2516,BA2908D,BA2908R,BA2908R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2058,BA2054D,BA2054R,BA2054R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2415,BA2872D,BA2872R,BA2872R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2308,,BA2526R,BA2526R,Waves1+2,Peripheral Blood,FALSE,y,n,n,False,True,False
+2308,BA2197D,,BA2197D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2523,BA2232D,,BA2232D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2523,BA3145D,BA3145R,BA3145R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2121,BA2041D,BA2041R,BA2041R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2121,,BA2096R,BA2096R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,y,True,True,False
+2575,BA2464D,BA2464R,BA2464R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2144,BA2902D,BA2902R,BA2902R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2124,BA2491D,,BA2491D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2484,BA2541D,BA2541R,BA2541R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2127,BA2143D,BA2143R,BA2143R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2051,BA2380D,,BA2380D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2813,BA3301D,,BA3301D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2482,BA2769D,BA2769R,BA2769R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2178,BA2843D,BA2843R,BA2843R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2435,BA2974D,,BA2974D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2517,BA2497D,BA2497R,BA2497R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2119,BA2718D,BA2718R,BA2718R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2043,BA2575D,BA2575R,BA2575R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2404,BA3008D,BA3008R,BA3008R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2582,BA3049D,BA3049R,BA3049R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2477,BA2008D,,BA2008D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2461,,BA2593R,BA2593R,Waves1+2,Leukapheresis,FALSE,y,n,y,True,True,False
+2573,BA2791D,BA2791R,BA2791R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2150,BA2620D,BA2620R,BA2620R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2486,BA2629D,BA2629R,BA2629R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2180,BA3020D,,BA3020D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2180,BA2965D,,BA2965D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2364,BA2870D,BA2870R,BA2870R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2151,BA2423D,BA2423R,BA2423R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2103,BA2682D,BA2682R,BA2682R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2294,BA2276D,BA2276R,BA2276R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2032,BA2348D,BA2348R,BA2348R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2346,BA2709D,BA2709R,BA2709R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2141,BA2789D,BA2789R,BA2789R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2552,BA2650D,,BA2650D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2552,BA2694D,BA2694R,BA2694R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2244,BA2722D,BA2722R,BA2722R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2583,BA3051D,BA3051R,BA3051R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2283,BA2538D,BA2538R,BA2538R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2175,BA2583D,BA2583R,BA2583R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2056,BA2292D,BA2292R,BA2292R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2285,BA2806D,BA2806R,BA2806R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2293,BA2268D,,BA2268D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2301,BA2153D,BA2153R,BA2153R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2301,BA2674D,BA2674R,BA2674R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2301,BA2809D,BA2809R,BA2809R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2262,BA3025D,BA3025R,BA3025R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2258,BA2777D,,BA2777D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2225,BA2523D,BA2523R,BA2523R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2225,BA2206D,,BA2206D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2324,BA3027D,BA3027R,BA3027R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2214,BA2835D,,BA2835D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2189,BA2049D,,BA2049D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2250,BA2441D,BA2441R,BA2441R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2409,BA2514D,BA2514R,BA2514R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2409,BA2695D,BA2695R,BA2695R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2400,BA2520D,BA2520R,BA2520R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2237,BA2671D,,BA2671D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2001,BA2702D,,BA2702D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2174,BA2805D,,BA2805D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2362,BA3028D,,BA3028D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2362,,BA2479R,BA2479R,Waves1+2,Peripheral Blood,FALSE,y,n,n,False,True,False
+2217,BA2157D,,BA2157D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2303,,BA2281R,BA2281R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,n,False,True,False
+2069,BA2932D,BA2932R,BA2932R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2000,BA2123D,BA2123R,BA2123R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2275,BA2844D,BA2844R,BA2844R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2170,BA2660D,BA2660R,BA2660R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2242,BA2836D,BA2836R,BA2836R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2366,BA2714D,BA2714R,BA2714R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2366,BA3317D,BA3317R,BA3317R,Waves3+4,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2024,BA2606D,,BA2606D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2263,BA2440D,BA2440R,BA2440R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2445,BA2036D,BA2036R,BA2036R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2306,BA2828D,BA2828R,BA2828R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2334,BA2251D,BA2251R,BA2251R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2584,BA3053D,BA3053R,BA3053R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2114,BA2952D,BA2952R,BA2952R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2495,BA2410D,BA2410R,BA2410R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2342,BA2139D,BA2139R,BA2139R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2464,BA2051D,BA2051R,BA2051R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2323,BA2532D,BA2532R,BA2532R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2110,BA2986D,BA2986R,BA2986R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2246,BA2494D,BA2494R,BA2494R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2585,BA3056D,,BA3056D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2585,BA3054D,,BA3054D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2502,BA2666D,,BA2666D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2533,BA2515D,BA2515R,BA2515R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2566,BA2748D,BA2748R,BA2748R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2566,BA2577D,BA2577R,BA2577R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2453,BA2622D,BA2622R,BA2622R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2453,BA2758D,BA2758R,BA2758R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2453,BA2930D,BA2930R,BA2930R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2098,BA2164D,,BA2164D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,y,True,False,True
+2327,BA2970D,BA2970R,BA2970R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2586,BA3058D,,BA3058D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2587,,BA3059R,BA3059R,Waves1+2,Peripheral Blood,FALSE,y,n,n,False,True,False
+2587,BA3061D,,BA3061D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2470,BA2238D,,BA2238D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2107,BA2839D,BA2839R,BA2839R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2048,BA2112D,,BA2112D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2048,BA3080D,,BA3080D,Waves3+4,Peripheral Blood,TRUE,n,y,y,True,False,True
+2442,BA2868D,BA2868R,BA2868R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2236,BA3011D,BA3011R,BA3011R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2412,BA2052D,BA2052R,BA2052R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2073,BA2510D,BA2510R,BA2510R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2521,BA2691D,BA2691R,BA2691R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2571,BA2366D,,BA2366D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2487,BA2374D,BA2374R,BA2374R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2101,BA2804D,BA2804R,BA2804R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2456,BA2670D,BA2670R,BA2670R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2133,BA2675D,BA2675R,BA2675R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2387,BA2031D,BA2031R,BA2031R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2387,BA2146D,,BA2146D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,y,True,False,True
+2064,BA2589D,BA2589R,BA2589R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2338,BA2933D,,BA2933D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2338,BA2198D,BA2198R,BA2198R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2066,BA2066D,BA2066R,BA2066R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2449,BA2422D,,BA2422D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2077,BA2344D,BA2344R,BA2344R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2077,BA2534D,BA2534R,BA2534R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2350,BA2459D,BA2459R,BA2459R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2240,BA2229D,BA2229R,BA2229R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2329,BA2559D,BA2559R,BA2559R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2343,BA2093D,BA2093R,BA2093R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2304,BA2000D,BA2000R,BA2000R,Waves1+2,Leukapheresis,FALSE,y,y,y,True,True,True
+2532,BA2425D,BA2425R,BA2425R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2019,BA2905D,BA2905R,BA2905R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2010,BA2304D,BA2304R,BA2304R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2494,BA2976D,BA2976R,BA2976R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2292,BA2386D,BA2386R,BA2386R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2292,BA2879D,BA2879R,BA2879R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2292,BA3400D,BA3400R,BA3400R,Waves3+4,Peripheral Blood,TRUE,y,y,y,True,True,True
+2147,BA2181D,,BA2181D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2424,BA2035D,BA2035R,BA2035R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2524,BA2760D,BA2760R,BA2760R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2291,BA2201D,BA2201R,BA2201R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2072,BA2642D,,BA2642D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2072,,BA2355R,BA2355R,Waves1+2,Bone Marrow Aspirate,FALSE,y,n,n,False,True,False
+2088,BA2113D,BA2113R,BA2113R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2402,BA2155D,BA2155R,BA2155R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2039,BA2955D,BA2955R,BA2955R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2328,BA2502D,BA2502R,BA2502R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2060,BA2322D,BA2322R,BA2322R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2588,BA3062D,,BA3062D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2065,BA2020D,BA2020R,BA2020R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2357,BA2166D,,BA2166D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2076,BA2886D,,BA2886D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2014,BA2226D,BA2226R,BA2226R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2513,BA2376D,BA2376R,BA2376R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2360,BA2889D,BA2889R,BA2889R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2371,BA2200D,BA2200R,BA2200R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2356,BA2121D,BA2121R,BA2121R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2577,BA2944D,BA2944R,BA2944R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2589,BA3064D,BA3064R,BA3064R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2432,BA2033D,BA2033R,BA2033R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2116,BA2867D,BA2867R,BA2867R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2080,BA2089D,BA2089R,BA2089R,Waves1+2,Leukapheresis,FALSE,y,y,y,True,True,True
+2080,BA2034D,BA2034R,BA2034R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2202,BA2224D,BA2224R,BA2224R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2202,BA2470D,BA2470R,BA2470R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2265,BA2046D,BA2046R,BA2046R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2111,BA2972D,BA2972R,BA2972R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2411,BA2978D,BA2978R,BA2978R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2238,BA2829D,BA2829R,BA2829R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2238,BA2579D,BA2579R,BA2579R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2238,BA2249D,BA2249R,BA2249R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2238,BA2979D,,BA2979D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2437,BA2851D,BA2851R,BA2851R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2215,BA2587D,BA2587R,BA2587R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2025,BA2461D,BA2461R,BA2461R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2122,BA2024D,BA2024R,BA2024R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2049,BA2623D,BA2623R,BA2623R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2511,BA2426D,BA2426R,BA2426R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2386,BA2271D,BA2271R,BA2271R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2420,BA3004D,BA3004R,BA3004R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2478,BA3010D,BA3010R,BA3010R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2393,BA2662D,BA2662R,BA2662R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2044,BA2280D,BA2280R,BA2280R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2044,BA2277D,BA2277R,BA2277R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2137,BA2230D,,BA2230D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2218,BA2658D,BA2658R,BA2658R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2218,BA2484D,,BA2484D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2257,BA2512D,BA2512R,BA2512R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2375,BA2457D,,BA2457D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2381,BA2394D,BA2394R,BA2394R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2018,BA2950D,BA2950R,BA2950R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2156,BA2981D,BA2981R,BA2981R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2226,,BA2934R,BA2934R,Waves1+2,Peripheral Blood,FALSE,y,n,n,False,True,False
+2226,BA2668D,,BA2668D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2351,BA2539D,BA2539R,BA2539R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2177,BA2339D,BA2339R,BA2339R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2177,BA2786D,BA2786R,BA2786R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2425,BA2738D,,BA2738D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2074,BA2256D,BA2256R,BA2256R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2172,BA2483D,BA2483R,BA2483R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2172,BA3002D,BA3002R,BA3002R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2251,BA2109D,BA2109R,BA2109R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2507,BA2242D,BA2242R,BA2242R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2140,BA2132D,BA2132R,BA2132R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2498,BA2618D,BA2618R,BA2618R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2004,BA2846D,BA2846R,BA2846R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2433,BA2521D,BA2521R,BA2521R,Both,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2139,BA2885D,BA2885R,BA2885R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2368,BA2639D,BA2639R,BA2639R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2138,BA2775D,BA2775R,BA2775R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2410,BA2402D,BA2402R,BA2402R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2201,BA2925D,,BA2925D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2201,BA2097D,BA2097R,BA2097R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2590,BA3065D,,BA3065D,Waves1+2,Peripheral Blood,TRUE,n,y,y,True,False,True
+2421,BA2114D,,BA2114D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2287,BA2661D,,BA2661D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2196,BA2399D,BA2399R,BA2399R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2068,BA2692D,,BA2692D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2514,BA2103D,,BA2103D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2210,BA2850D,BA2850R,BA2850R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2210,BA2993D,BA2993R,BA2993R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2210,BA2566D,,BA2566D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2210,BA3389D,,BA3389D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2319,BA2027D,,BA2027D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2009,BA2451D,,BA2451D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2009,BA3322D,BA3322R,BA3322R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2341,BA2174D,BA2174R,BA2174R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2341,BA2314D,,BA2314D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2136,BA2004D,BA2004R,BA2004R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2344,BA3001D,BA3001R,BA3001R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2565,BA2664D,,BA2664D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2090,BA2911D,BA2911R,BA2911R,Waves1+2,Leukapheresis,FALSE,y,y,n,False,True,True
+2222,BA2311D,BA2311R,BA2311R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2155,BA2669D,,BA2669D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2183,BA3040D,BA3040R,BA3040R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2041,BA2724D,BA2724R,BA2724R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2322,BA2837D,BA2837R,BA2837R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2145,BA2821D,BA2821R,BA2821R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2337,BA2363D,BA2363R,BA2363R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2316,BA2233D,BA2233R,BA2233R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2232,BA2744D,BA2744R,BA2744R,Waves1+2,Leukapheresis,FALSE,y,y,y,True,True,True
+2031,BA2501D,BA2501R,BA2501R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2197,BA2301D,BA2301R,BA2301R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2568,BA2880D,BA2880R,BA2880R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2347,BA2621D,BA2621R,BA2621R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2436,BA2852D,BA2852R,BA2852R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2383,BA2133D,BA2133R,BA2133R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2383,BA2473D,BA2473R,BA2473R,Both,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2383,BA2222D,,BA2222D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2465,BA2866D,BA2866R,BA2866R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2035,BA2212D,BA2212R,BA2212R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2219,BA2477D,BA2477R,BA2477R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2219,BA2244D,BA2244R,BA2244R,Waves1+2,Leukapheresis,FALSE,y,y,y,True,True,True
+2219,BA3089D,BA3089R,BA3089R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2526,BA2190D,,BA2190D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2266,BA2685D,BA2685R,BA2685R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2266,BA2875D,,BA2875D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2544,BA2273D,BA2273R,BA2273R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2544,BA2490D,,BA2490D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2057,BA2659D,BA2659R,BA2659R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2310,BA2124D,BA2124R,BA2124R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2276,BA2369D,BA2369R,BA2369R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2534,BA2586D,,BA2586D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2426,BA2400D,BA2400R,BA2400R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2061,BA2762D,BA2762R,BA2762R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2537,BA2312D,BA2312R,BA2312R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2206,BA2813D,BA2813R,BA2813R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2471,BA2211D,BA2211R,BA2211R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2321,BA2171D,BA2171R,BA2171R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2522,BA2746D,BA2746R,BA2746R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2522,BA3075D,BA3075R,BA3075R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2395,BA2798D,BA2798R,BA2798R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2395,BA2883D,BA2883R,BA2883R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2395,BA3342D,,BA3342D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2515,BA2288D,BA2288R,BA2288R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2146,BA2801D,BA2801R,BA2801R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2691,BA3407D,BA3407R,BA3407R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2046,BA3030D,BA3030R,BA3030R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2441,BA2588D,BA2588R,BA2588R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2497,BA2296D,BA2296R,BA2296R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2037,BA2300D,BA2300R,BA2300R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2161,BA2903D,BA2903R,BA2903R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2430,BA2652D,,BA2652D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2488,BA2545D,BA2545R,BA2545R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2311,BA2945D,,BA2945D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2311,BA2529D,,BA2529D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2468,BA2840D,BA2840R,BA2840R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2171,BA2790D,,BA2790D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2531,BA2528D,BA2528R,BA2528R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2535,BA2646D,BA2646R,BA2646R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2591,BA3067D,BA3067R,BA3067R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2591,BA3068D,BA3068R,BA3068R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2181,BA2240D,BA2240R,BA2240R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2181,BA2613D,,BA2613D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2185,BA2926D,BA2926R,BA2926R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2052,BA2272D,BA2272R,BA2272R,Waves1+2,Leukapheresis,FALSE,y,y,y,True,True,True
+2085,,BA2306R,BA2306R,Waves1+2,Peripheral Blood,FALSE,y,n,y,True,True,False
+2085,BA2842D,BA2842R,BA2842R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2085,BA2855D,BA2855R,BA2855R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2085,BA2040D,BA2040R,BA2040R,Both,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2592,BA3070D,BA3070R,BA3070R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2592,BA3071D,BA3071R,BA3071R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2592,BA3072D,BA3072R,BA3072R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2550,BA2765D,BA2765R,BA2765R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2450,BA2904D,BA2904R,BA2904R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2527,BA2365D,,BA2365D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2309,BA2726D,BA2726R,BA2726R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2309,BA3076D,BA3076R,BA3076R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2309,BA3077D,BA3077R,BA3077R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2247,BA2234D,BA2234R,BA2234R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2318,BA2022D,BA2022R,BA2022R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2572,BA2228D,BA2228R,BA2228R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2182,BA2037D,BA2037R,BA2037R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2320,BA2184D,BA2184R,BA2184R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2040,BA2295D,,BA2295D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2213,BA3009D,BA3009R,BA3009R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2355,BA2891D,BA2891R,BA2891R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2549,BA2442D,BA2442R,BA2442R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2463,BA2882D,BA2882R,BA2882R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2553,BA2656D,BA2656R,BA2656R,Waves1+2,Peripheral Blood,unknown,y,y,y,True,True,True
+2078,BA2838D,,BA2838D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2078,BA2319D,,BA2319D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2277,BA2385D,BA2385R,BA2385R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2100,BA2705D,BA2705R,BA2705R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2440,BA2347D,BA2347R,BA2347R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2440,BA2379D,BA2379R,BA2379R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2440,BA2180D,,BA2180D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2462,BA2967D,,BA2967D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2208,BA2752D,,BA2752D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2062,BA2078D,,BA2078D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2519,BA2663D,BA2663R,BA2663R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2264,BA2397D,,BA2397D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2367,BA2570D,BA2570R,BA2570R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2209,BA2764D,BA2764R,BA2764R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2363,BA2209D,BA2209R,BA2209R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2332,BA2989D,BA2989R,BA2989R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2296,BA2605D,,BA2605D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2528,BA2261D,BA2261R,BA2261R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2556,BA2721D,BA2721R,BA2721R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2556,BA2401D,,BA2401D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2094,BA2728D,BA2728R,BA2728R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2192,BA2715D,BA2715R,BA2715R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2192,BA2116D,BA2116R,BA2116R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2530,BA2469D,BA2469R,BA2469R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2033,BA2269D,BA2269R,BA2269R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2414,BA2098D,BA2098R,BA2098R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2414,BA2090D,,BA2090D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2228,BA2951D,BA2951R,BA2951R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2083,BA2778D,BA2778R,BA2778R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2129,BA2163D,BA2163R,BA2163R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2664,BA3153D,BA3153R,BA3153R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2557,BA2817D,BA2817R,BA2817R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2542,BA2820D,BA2820R,BA2820R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2255,BA2704D,BA2704R,BA2704R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2390,BA2723D,BA2723R,BA2723R,Waves1+2,Peripheral Blood,TRUE,y,y,n,False,True,True
+2390,BA2492D,BA2492R,BA2492R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2153,BA2088D,BA2088R,BA2088R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2153,,BA3202R,BA3202R,Waves3+4,Bone Marrow Aspirate,FALSE,y,n,n,False,True,False
+2095,BA2614D,,BA2614D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2618,BA3139D,BA3139R,BA3139R,Waves3+4,Peripheral Blood,TRUE,y,y,y,True,True,True
+2618,BA3285D,BA3285R,BA3285R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2536,BA2784D,,BA2784D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2422,BA2584D,BA2584R,BA2584R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2599,BA3132D,,BA3132D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2187,BA2443D,,BA2443D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2158,BA2083D,,BA2083D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2830,BA3079D,BA3079R,BA3079R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2439,BA2547D,,BA2547D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2333,BA2417D,BA2417R,BA2417R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2444,BA2361D,BA2361R,BA2361R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2284,BA2450D,BA2450R,BA2450R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2284,BA2994D,BA2994R,BA2994R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2284,BA2824D,BA2824R,BA2824R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2224,BA2987D,,BA2987D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2224,BA2079D,BA2079R,BA2079R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2224,BA3099D,BA3099R,BA3099R,Waves3+4,Peripheral Blood,TRUE,y,y,y,True,True,True
+2379,BA3024D,,BA3024D,Waves1+2,Peripheral Blood,FALSE,n,y,n,False,False,True
+2203,BA2552D,BA2552R,BA2552R,Waves1+2,Peripheral Blood,TRUE,y,y,n,False,True,True
+2546,BA2472D,BA2472R,BA2472R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2028,BA2144D,,BA2144D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2816,BA3420D,,BA3420D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2467,BA2047D,BA2047R,BA2047R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2483,BA2101D,BA2101R,BA2101R,Waves1+2,Peripheral Blood,FALSE,y,y,n,False,True,True
+2126,BA2082D,BA2082R,BA2082R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2555,BA2284D,,BA2284D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2481,BA2456D,BA2456R,BA2456R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2382,BA2175D,BA2175R,BA2175R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2377,BA2507D,BA2507R,BA2507R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2493,BA2563D,BA2563R,BA2563R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2194,BA2092D,,BA2092D,Waves1+2,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2194,BA3164D,BA3164R,BA3164R,Waves3+4,Peripheral Blood,TRUE,y,y,y,True,True,True
+2194,BA3235D,BA3235R,BA3235R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2803,BA3298D,,BA3298D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2190,BA2734D,,BA2734D,Waves1+2,Peripheral Blood,FALSE,n,y,y,True,False,True
+2434,BA2576D,,BA2576D,Waves1+2,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2520,BA2984D,BA2984R,BA2984R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2307,BA2414D,BA2414R,BA2414R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2168,BA2697D,BA2697R,BA2697R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2117,BA2999D,BA2999R,BA2999R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2280,BA2644D,BA2644R,BA2644R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2280,BA2011D,BA2011R,BA2011R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2538,BA2217D,BA2217R,BA2217R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2234,BA2454D,BA2454R,BA2454R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2431,BA2776D,BA2776R,BA2776R,Waves1+2,Peripheral Blood,FALSE,y,y,y,True,True,True
+2282,BA2218D,BA2218R,BA2218R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2547,BA2135D,BA2135R,BA2135R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2547,BA3321D,,BA3321D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2756,BA3292D,,BA3292D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2508,BA2914D,BA2914R,BA2914R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2670,BA3272D,,BA3272D,Waves3+4,Bone Marrow Aspirate,TRUE,n,y,n,False,False,True
+2120,BA2500D,BA2500R,BA2500R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2315,BA2519D,,BA2519D,Waves1+2,Peripheral Blood,TRUE,n,y,y,True,False,True
+2143,BA2406D,BA2406R,BA2406R,Waves1+2,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2268,BA2830D,BA2830R,BA2830R,Waves1+2,Peripheral Blood,TRUE,y,y,y,True,True,True
+2268,BA2353D,BA2353R,BA2353R,Both,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2673,BA3108D,BA3108R,BA3108R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2475,BA2924D,BA2924R,BA2924R,Both,Peripheral Blood,TRUE,y,y,y,True,True,True
+2475,BA3192D,BA3192R,BA3192R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2570,BA2303D,BA2303R,BA2303R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2163,BA2647D,BA2647R,BA2647R,Waves1+2,Bone Marrow Aspirate,TRUE,y,y,n,False,True,True
+2216,BA2160D,BA2160R,BA2160R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2131,BA2590D,BA2590R,BA2590R,Both,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2827,BA3195D,BA3195R,BA3195R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2500,BA2516D,BA2516R,BA2516R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2372,BA3036D,BA3036R,BA3036R,Both,Peripheral Blood,FALSE,y,y,y,True,True,True
+2086,BA2971D,BA2971R,BA2971R,Both,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2695,BA3410D,BA3410R,BA3410R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2709,BA3118D,BA3118R,BA3118R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2668,BA3206D,BA3206R,BA3206R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2735,BA3432D,,BA3432D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2624,BA3217D,BA3217R,BA3217R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2701,BA3405D,BA3405R,BA3405R,Waves3+4,Peripheral Blood,FALSE,y,y,n,False,True,True
+2811,BA3306D,BA3306R,BA3306R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2809,BA3371D,BA3371R,BA3371R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2761,BA3179D,,BA3179D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2666,BA3413D,BA3413R,BA3413R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2615,BA3411D,BA3411R,BA3411R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2747,BA3133D,BA3133R,BA3133R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2780,BA3451D,BA3451R,BA3451R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2645,BA3286D,BA3286R,BA3286R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2645,BA3221D,BA3221R,BA3221R,Waves3+4,Peripheral Blood,FALSE,y,y,n,False,True,True
+2727,BA3212D,BA3212R,BA3212R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2790,BA3103D,BA3103R,BA3103R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2792,BA3271D,BA3271R,BA3271R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2758,BA3152D,BA3152R,BA3152R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2626,BA3095D,BA3095R,BA3095R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2661,BA3168D,,BA3168D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2815,BA3251D,BA3251R,BA3251R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2801,BA3201D,,BA3201D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2801,BA3358D,,BA3358D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2655,BA3362D,BA3362R,BA3362R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2733,BA3135D,BA3135R,BA3135R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2689,BA3408D,BA3408R,BA3408R,Waves3+4,Peripheral Blood,FALSE,y,y,n,False,True,True
+2819,BA3160D,,BA3160D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2823,BA3187D,BA3187R,BA3187R,Waves3+4,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2630,BA3098D,BA3098R,BA3098R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2613,BA3435D,BA3435R,BA3435R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2633,BA3261D,BA3261R,BA3261R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2767,BA3203D,BA3203R,BA3203R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2822,BA3082D,,BA3082D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2652,BA3174D,BA3174R,BA3174R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2608,BA3299D,BA3299R,BA3299R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2708,BA3347D,BA3347R,BA3347R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2686,BA3126D,BA3126R,BA3126R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2598,BA3372D,,BA3372D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2678,BA3223D,,BA3223D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2766,BA3380D,BA3380R,BA3380R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2631,BA3114D,BA3114R,BA3114R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2835,BA3109D,BA3109R,BA3109R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2835,BA3452D,BA3452R,BA3452R,Waves3+4,Peripheral Blood,TRUE,y,y,y,True,True,True
+2835,BA3343D,,BA3343D,Waves3+4,Peripheral Blood,unknown,n,y,y,True,False,True
+2824,BA3418D,BA3418R,BA3418R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2829,BA3245D,BA3245R,BA3245R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2785,BA3085D,BA3085R,BA3085R,Waves3+4,Peripheral Blood,FALSE,y,y,n,False,True,True
+2596,BA3128D,BA3128R,BA3128R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2605,BA3423D,BA3423R,BA3423R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2784,BA3173D,BA3173R,BA3173R,Waves3+4,Peripheral Blood,FALSE,y,y,n,False,True,True
+2719,BA3171D,BA3171R,BA3171R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2818,BA3277D,BA3277R,BA3277R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2644,BA3210D,BA3210R,BA3210R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2614,BA3157D,BA3157R,BA3157R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2681,BA3433D,BA3433R,BA3433R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2617,BA3374D,BA3374R,BA3374R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2617,BA3403D,BA3403R,BA3403R,Waves3+4,Bone Marrow Aspirate,TRUE,y,y,y,True,True,True
+2617,BA3222D,BA3222R,BA3222R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2627,BA3450D,BA3450R,BA3450R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2704,BA3167D,BA3167R,BA3167R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2622,BA3269D,BA3269R,BA3269R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2732,BA3246D,,BA3246D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2713,BA3110D,BA3110R,BA3110R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2702,BA3156D,BA3156R,BA3156R,Waves3+4,Peripheral Blood,FALSE,y,y,n,False,True,True
+2656,BA3151D,,BA3151D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2734,BA3226D,BA3226R,BA3226R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2659,BA3421D,BA3421R,BA3421R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2714,BA3232D,BA3232R,BA3232R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2671,BA3365D,,BA3365D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2677,BA3289D,BA3289R,BA3289R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2728,BA3430D,BA3430R,BA3430R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2643,BA3399D,BA3399R,BA3399R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2794,BA3327D,,BA3327D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2698,BA3428D,,BA3428D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2690,BA3419D,,BA3419D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2736,BA3384D,BA3384R,BA3384R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2807,BA3427D,BA3427R,BA3427R,Waves3+4,Peripheral Blood,FALSE,y,y,n,False,True,True
+2609,BA3449D,BA3449R,BA3449R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2638,BA3163D,BA3163R,BA3163R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2646,BA3158D,BA3158R,BA3158R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2755,BA3436D,BA3436R,BA3436R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2768,BA3154D,BA3154R,BA3154R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2740,BA3162D,BA3162R,BA3162R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2616,BA3355D,,BA3355D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2705,BA3081D,,BA3081D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2699,BA3352D,BA3352R,BA3352R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2694,BA3084D,BA3084R,BA3084R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2597,BA3149D,BA3149R,BA3149R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2662,BA3169D,BA3169R,BA3169R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2770,BA3180D,BA3180R,BA3180R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2725,BA3255D,BA3255R,BA3255R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2834,BA3438D,BA3438R,BA3438R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2775,BA3345D,BA3345R,BA3345R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2647,BA3431D,BA3431R,BA3431R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2667,BA3181D,BA3181R,BA3181R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2628,BA3341D,BA3341R,BA3341R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2700,BA3191D,BA3191R,BA3191R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2738,BA3197D,BA3197R,BA3197R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2675,BA3370D,,BA3370D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2752,BA3448D,BA3448R,BA3448R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2764,BA3453D,BA3453R,BA3453R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2796,BA3406D,BA3406R,BA3406R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2772,BA3308D,BA3308R,BA3308R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2601,BA3134D,,BA3134D,Waves3+4,Peripheral Blood,FALSE,n,y,n,False,False,True
+2663,BA3248D,,BA3248D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,n,False,False,True
+2743,BA3186D,BA3186R,BA3186R,Waves3+4,Peripheral Blood,TRUE,y,y,y,True,True,True
+2640,BA3334D,BA3334R,BA3334R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2669,BA3447D,BA3447R,BA3447R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2810,BA3116D,BA3116R,BA3116R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2648,BA3280D,BA3280R,BA3280R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2769,BA3185D,BA3185R,BA3185R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2660,BA3094D,BA3094R,BA3094R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2593,BA3318D,BA3318R,BA3318R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2632,BA3216D,BA3216R,BA3216R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2748,BA3332D,BA3332R,BA3332R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2820,BA3214D,BA3214R,BA3214R,Waves3+4,Bone Marrow Aspirate,unknown,y,y,y,True,True,True
+2802,BA3204D,,BA3204D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2831,BA3141D,BA3141R,BA3141R,Waves3+4,Bone Marrow Aspirate,unknown,y,y,y,True,True,True
+2680,BA3373D,BA3373R,BA3373R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2707,BA3319D,BA3319R,BA3319R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2741,BA3328D,BA3328R,BA3328R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2711,BA3240D,BA3240R,BA3240R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2612,BA3142D,BA3142R,BA3142R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2742,BA3339D,BA3339R,BA3339R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2746,BA3333D,BA3333R,BA3333R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2754,BA3381D,BA3381R,BA3381R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2753,BA3290D,BA3290R,BA3290R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2641,BA3207D,BA3207R,BA3207R,Waves3+4,Leukapheresis,FALSE,y,y,y,True,True,True
+2634,BA3305D,BA3305R,BA3305R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2651,BA3434D,BA3434R,BA3434R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2676,BA3189D,BA3189R,BA3189R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2603,BA3264D,BA3264R,BA3264R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2715,BA3329D,BA3329R,BA3329R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2600,BA3417D,BA3417R,BA3417R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2730,BA3367D,BA3367R,BA3367R,Waves3+4,Bone Marrow Aspirate,unknown,y,y,y,True,True,True
+2658,BA3225D,BA3225R,BA3225R,Waves3+4,Leukapheresis,FALSE,y,y,y,True,True,True
+2798,BA3183D,BA3183R,BA3183R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2674,BA3397D,BA3397R,BA3397R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2720,BA3311D,BA3311R,BA3311R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2783,BA3175D,BA3175R,BA3175R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2636,BA3422D,BA3422R,BA3422R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2717,BA3228D,BA3228R,BA3228R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2817,BA3213D,BA3213R,BA3213R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2637,BA3368D,,BA3368D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2825,BA3415D,BA3415R,BA3415R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2814,BA3270D,BA3270R,BA3270R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2625,BA3324D,BA3324R,BA3324R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2808,BA3401D,,BA3401D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2757,BA3194D,BA3194R,BA3194R,Waves3+4,Peripheral Blood,unknown,y,y,n,False,True,True
+2602,BA3335D,BA3335R,BA3335R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2724,BA3199D,BA3199R,BA3199R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2797,BA3326D,BA3326R,BA3326R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2657,BA3297D,BA3297R,BA3297R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2650,BA3227D,BA3227R,BA3227R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2653,BA3394D,BA3394R,BA3394R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2833,BA3412D,BA3412R,BA3412R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2685,BA3293D,BA3293R,BA3293R,Waves3+4,Leukapheresis,TRUE,y,y,y,True,True,True
+2718,BA3250D,BA3250R,BA3250R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2779,BA3205D,,BA3205D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2793,BA3177D,BA3177R,BA3177R,Waves3+4,Leukapheresis,FALSE,y,y,y,True,True,True
+2812,BA3315D,BA3315R,BA3315R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2804,BA3182D,BA3182R,BA3182R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2806,BA3260D,BA3260R,BA3260R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2621,BA3369D,BA3369R,BA3369R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2737,BA3078D,BA3078R,BA3078R,Waves3+4,Leukapheresis,FALSE,y,y,y,True,True,True
+2654,BA3386D,BA3386R,BA3386R,Waves3+4,Leukapheresis,FALSE,y,y,y,True,True,True
+2786,BA3445D,BA3445R,BA3445R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2765,BA3176D,BA3176R,BA3176R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2739,BA3258D,BA3258R,BA3258R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2739,BA3446D,BA3446R,BA3446R,Waves3+4,Peripheral Blood,TRUE,y,y,y,True,True,True
+2763,BA3295D,BA3295R,BA3295R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2723,BA3283D,BA3283R,BA3283R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2744,BA3390D,BA3390R,BA3390R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2639,BA3275D,BA3275R,BA3275R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2649,BA3136D,BA3136R,BA3136R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2726,BA3190D,BA3190R,BA3190R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2688,BA3234D,BA3234R,BA3234R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2693,BA3087D,BA3087R,BA3087R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2679,BA3454D,BA3454R,BA3454R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2805,BA3302D,BA3302R,BA3302R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2805,BA3242D,BA3242R,BA3242R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2629,BA3117D,BA3117R,BA3117R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2692,BA3083D,BA3083R,BA3083R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2672,BA3266D,BA3266R,BA3266R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2773,BA3268D,BA3268R,BA3268R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2619,BA3229D,BA3229R,BA3229R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2619,BA3138D,BA3138R,BA3138R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2619,BA3388D,BA3388R,BA3388R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2696,BA3353D,BA3353R,BA3353R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2703,BA3312D,BA3312R,BA3312R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2778,BA3119D,BA3119R,BA3119R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2731,BA3219D,BA3219R,BA3219R,Waves3+4,Leukapheresis,FALSE,y,y,y,True,True,True
+2623,BA3351D,BA3351R,BA3351R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2788,BA3357D,BA3357R,BA3357R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2620,BA3208D,BA3208R,BA3208R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2716,BA3310D,BA3310R,BA3310R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2665,BA3200D,BA3200R,BA3200R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2782,BA3325D,BA3325R,BA3325R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2776,BA3146D,BA3146R,BA3146R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2697,BA3211D,BA3211R,BA3211R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2760,BA3237D,BA3237R,BA3237R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2610,BA3130D,BA3130R,BA3130R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2781,BA3376D,BA3376R,BA3376R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2721,BA3196D,,BA3196D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2706,BA3125D,,BA3125D,Waves3+4,Leukapheresis,FALSE,n,y,y,True,False,True
+2759,BA3137D,BA3137R,BA3137R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2595,BA3300D,BA3300R,BA3300R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2749,BA3375D,BA3375R,BA3375R,Waves3+4,Peripheral Blood,FALSE,y,y,y,True,True,True
+2774,BA3249D,BA3249R,BA3249R,Waves3+4,Peripheral Blood,unknown,y,y,y,True,True,True
+2594,BA3385D,BA3385R,BA3385R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2607,BA3416D,BA3416R,BA3416R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,y,True,True,True
+2604,BA3281D,,BA3281D,Waves3+4,Bone Marrow Aspirate,TRUE,n,y,y,True,False,True
+2611,BA3123D,BA3123R,BA3123R,Waves3+4,Bone Marrow Aspirate,FALSE,y,y,n,False,True,True
+2712,BA3088D,,BA3088D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2795,BA3309D,,BA3309D,Waves3+4,Leukapheresis,unknown,n,y,y,True,False,True
+2791,BA3129D,,BA3129D,Waves3+4,Peripheral Blood,unknown,n,y,y,True,False,True
+2800,BA3284D,,BA3284D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
+2722,BA3111D,,BA3111D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2687,BA3209D,,BA3209D,Waves3+4,Peripheral Blood,FALSE,n,y,y,True,False,True
+2750,BA3100D,,BA3100D,Waves3+4,Bone Marrow Aspirate,FALSE,n,y,y,True,False,True
