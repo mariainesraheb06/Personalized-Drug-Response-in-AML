@@ -1,0 +1,19 @@
+Feature,Type,Test,Statistic,p_value,Significant (p<0.05),Cluster_Medians
+%.Blasts.in.BM,Numeric,Kruskal-Wallis,178.501,1.7341549139309408e-39,True,"{'C1': 82.0, 'C2': 33.0, 'C3': 76.0}"
+%.Blasts.in.PB,Numeric,Kruskal-Wallis,153.587,4.456158033403942e-34,True,"{'C1': 77.0, 'C2': 19.5, 'C3': 60.0}"
+NPM1_bin,Categorical/Binary,Chi-square,80.492,3.3222405227819538e-18,True,-
+wbcCount,Numeric,Kruskal-Wallis,79.328,5.945296549899477e-18,True,"{'C1': 24.9, 'C2': 8.82, 'C3': 41.88}"
+FLT3-ITD_bin,Categorical/Binary,Chi-square,72.059,2.2521653194627523e-16,True,-
+ELN2017,Categorical/Binary,Chi-square,109.421,5.779189824577052e-16,True,-
+allelic_ratio,Numeric,Kruskal-Wallis,56.786,4.667903141963241e-13,True,"{'C1': 0.0, 'C2': 0.0, 'C3': 0.0}"
+isTransformed,Categorical/Binary,Chi-square,47.829,4.1110943394949994e-11,True,-
+isDenovo,Categorical/Binary,Chi-square,32.903,7.164157383865071e-08,True,-
+RUNX1_bin,Categorical/Binary,Chi-square,32.484,8.836631794226732e-08,True,-
+TP53_bin,Categorical/Binary,Chi-square,23.537,7.745116320890768e-06,True,-
+ageAtDiagnosis,Numeric,Kruskal-Wallis,17.35,0.0001707991645342561,True,"{'C1': 58.5, 'C2': 63.0, 'C3': 60.0}"
+ASXL1_bin,Categorical/Binary,Chi-square,17.085,0.00019502715171975307,True,-
+CEBPA_Biallelic_bin,Categorical/Binary,Chi-square,12.608,0.0018292787063371662,True,-
+plateletCount,Numeric,Kruskal-Wallis,9.062,0.010771784320440445,True,"{'C1': 35.0, 'C2': 44.0, 'C3': 42.0}"
+isRelapse,Categorical/Binary,Chi-square,7.487,0.023674618805500338,True,-
+hemoglobin,Numeric,Kruskal-Wallis,6.561,0.03760715424095647,True,"{'C1': 8.3, 'C2': 8.65, 'C3': 8.2}"
+consensus_sex,Categorical/Binary,Chi-square,6.115,0.047009525187896126,True,-
