@@ -1,0 +1,4 @@
+cluster,n_down_genes,n_sig_terms,shared_terms_with_up,shared_with_up_top10,top_down_terms
+C1,1071,675,0,0,Immune System; Innate Immune System; Neutrophil Degranulation; Inflammatory Response; Immunoregulatory Interactions Between a Lymphoid and a non-Lymphoid Cell
+C2,386,10,1,1,Anterior/Posterior Pattern Specification (GO:0009952); Embryonic Skeletal System Morphogenesis (GO:0048704); Embryonic Organ Morphogenesis (GO:0048562); Embryonic Skeletal System Development (GO:0048706); Skeletal System Morphogenesis (GO:0048705)
+C3,711,50,11,1,heme Metabolism; Hydrogen Peroxide Catabolic Process (GO:0042744); One-Carbon Compound Transport (GO:0019755); Extracellular Matrix Organization; Hemostasis

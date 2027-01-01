@@ -1,0 +1,16 @@
+cluster,top_n,n_genes,n_sig_terms,shared_with_main_top10,top_terms
+C1,20,20,48,2,Cardiac Muscle Cell Differentiation (GO:0055007); Embryonic Skeletal System Morphogenesis (GO:0048704); Gonad Development (GO:0008406)
+C1,50,50,15,1,Kidney Development; Embryonic Skeletal System Morphogenesis (GO:0048704); Formation of the Ureteric Bud
+C1,100,100,1,0,Kidney Development
+C1,200,200,8,2,Anterior/Posterior Pattern Specification (GO:0009952); Embryonic Skeletal System Morphogenesis (GO:0048704); Embryonic Organ Morphogenesis (GO:0048562)
+C1,all,626,16,10,Anterior/Posterior Pattern Specification (GO:0009952); Embryonic Skeletal System Morphogenesis (GO:0048704); Detection of Chemical Stimulus Involved in Sensory Perception (GO:0050907)
+C2,20,20,20,3,Neutrophil Degranulation; Innate Immune System; Immune System
+C2,50,50,101,8,Neutrophil Degranulation; Innate Immune System; Immune System
+C2,100,100,114,8,Neutrophil Degranulation; Innate Immune System; Immune System
+C2,200,200,232,9,Neutrophil Degranulation; Innate Immune System; Immune System
+C2,all,834,500,10,TNF-alpha Signaling via NF-kB; Immune System; Neutrophil Degranulation
+C3,20,20,40,1,"Defective CHST14 Causes EDS, Musculocontractural Type; Defective CHSY1 Causes TPBS; Defective CHST3 Causes SEDCJD"
+C3,50,50,44,1,Positive Regulation of Response to Biotic Stimulus (GO:0002833); Positive Regulation of Response to External Stimulus (GO:0032103); Positive Regulation of Lipopolysaccharide-Mediated Signaling Pathway (GO:0031666)
+C3,100,100,51,4,Immunoregulatory Interactions Between a Lymphoid and a non-Lymphoid Cell; Binding and Uptake of Ligands by Scavenger Receptors; Positive Regulation of Response to External Stimulus (GO:0032103)
+C3,200,200,138,8,Immunoregulatory Interactions Between a Lymphoid and a non-Lymphoid Cell; Immune System; Positive Regulation of Response to External Stimulus (GO:0032103)
+C3,all,807,340,10,Immune System; Innate Immune System; Neutrophil Degranulation
